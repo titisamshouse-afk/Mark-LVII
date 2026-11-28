@@ -1,0 +1,10 @@
+{
+  "simulation": true,
+  "hardware_enabled": false,
+  "max_speed_scale": 0.1,
+  "require_confirmation_for_motion": true,
+  "arms": {
+    "left": {"enabled": true, "port": null, "calibrated": false},
+    "right": {"enabled": true, "port": null, "calibrated": false}
+  }
+}
